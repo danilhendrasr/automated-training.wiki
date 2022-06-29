@@ -1,4 +1,3 @@
-## Cara Penggunaan
 0. Prerequisite: Existing Projek Repository
 1. Adoptions
 3. Initial Training
