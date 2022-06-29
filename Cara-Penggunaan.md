@@ -4,3 +4,12 @@
 4. Retraining
 5. Discord Notification
 6. Model Inspection
+
+Jangan lupa tulis alur adopsi di sini
+
+Sama tambahin checklist adoption di sini:
+- [x] Ada modelnya
+- [ ] Server MLflow dah jalan
+- [ ] Bla bla
+- [ ] Bla bla
+- [ ] Bla bla
