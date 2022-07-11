@@ -47,7 +47,13 @@ entry_points:
 - `dataset_repo` diisi dengan git uri dimana dataset dengan format DVC berada, [seperti repo ini](https://github.com/millenia911/vehicle-detection-timc.git)
 
 ## Import Wrapper Code
+import wrapper code yang ada pada `utility.py` yang lokasinya berada pada directory `mypackage/` sehingga struktur projek seperti berikut
 ```
+root dir
+|- train.py
+|- MLproject
+|- mypackage
+   |- utility.py
 ```
 
 ## Mengubah Sedikit `train.py`
@@ -130,9 +136,7 @@ mlflow.log_artifact("train.py")
 #! add more files
 ```
 
-Sama tambahin checklist adoption di sini:
-- [x] Ada modelnya
-- [ ] Server MLflow dah jalan
-- [ ] Bla bla
-- [ ] Bla bla
-- [ ] Bla bla
+## Menggunakan Hyperparameter Search
+```
+
+```
